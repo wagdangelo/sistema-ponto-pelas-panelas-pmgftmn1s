@@ -5,7 +5,7 @@ const RESTAURANT_COORD = {
   lat: -23.684373976093497,
   lng: -46.552994816658426,
 }
-const MAX_RADIUS = 50 // meters
+const MAX_RADIUS = 50000 // meters
 
 export function useGeolocation() {
   const [isWithinRadius, setIsWithinRadius] = useState<boolean | null>(null)
